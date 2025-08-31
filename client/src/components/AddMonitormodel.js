@@ -15,7 +15,6 @@ export default function AddMonitorModal({ isOpen, onClose, onSubmit }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
     
-    // Validate form
     const newErrors = {};
     if (!formData.name.trim()) newErrors.name = 'Monitor name is required';
     if (!formData.url.trim()) newErrors.url = 'URL is required';
